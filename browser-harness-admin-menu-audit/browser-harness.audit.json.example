@@ -1,0 +1,9 @@
+{
+  "projectLabel": "My Admin App",
+  "entryUrl": "http://localhost:8080/app/#/welcome",
+  "outputBase": "bug-audit",
+  "menuRootSelector": ".ant-menu-root",
+  "waitMenuSeconds": 30,
+  "minRoutes": 5,
+  "notes": "Copy to project root as browser-harness.audit.json. Different login role => different menu_routes.json. Change entryUrl for other server IP/port."
+}
